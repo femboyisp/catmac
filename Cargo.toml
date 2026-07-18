@@ -1,0 +1,20 @@
+[package]
+name = "catmac"
+edition = "2021"
+version = "0.1.0"
+publish = false
+
+[dependencies]
+data-encoding = "2.9.0"
+hex = "0.4.3"
+hmac = "0.12.1"
+rand = "0.9.1"
+sha2 = "0.10.9"
+subtle = "2.6.1"
+thiserror = "2.0.12"
+
+[lints.clippy]
+allow_attributes = "warn"
+
+[lints.rust]
+rust_2018_idioms = { level = "deny", priority = -1 }
